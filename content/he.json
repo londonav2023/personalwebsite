@@ -1,0 +1,122 @@
+{
+  "lang": "he",
+  "dir": "rtl",
+  "meta": {
+    "title": "אביעד לונדון | מהנדס QA בכיר – בדיקות ידניות",
+    "description": "אביעד לונדון בודק תהליכים עסקיים מקצה לקצה במערכות CRM, ERP ו-Ticketing – מממשק המשתמש, דרך ה-API ועד מסד הנתונים."
+  },
+  "contact": {
+    "email": "aviad.london@gmail.com",
+    "emailSubject": "משרת QA",
+    "linkedin": "https://www.linkedin.com/in/aviad-london"
+  },
+  "portrait": {
+    "src": "../assets/portrait.jpg",
+    "position": "50% 30%",
+    "alt": "תמונת פנים וכתפיים של אביעד לונדון",
+    "initials": "AL"
+  },
+  "ui": {
+    "skip": "דילוג לתוכן הראשי",
+    "navLabel": "חלקי העמוד",
+    "nav": { "skills": "כישורים", "examples": "דוגמאות QA", "experience": "ניסיון", "contact": "יצירת קשר" },
+    "otherLang": { "code": "en", "label": "English", "title": "Read this site in English" },
+    "themeLabel": "ערכת נושא כהה",
+    "emailCta": "שלחו לי מייל על משרת QA",
+    "examplesCta": "לדוגמאות QA",
+    "linkedinCta": "הפרופיל שלי ב-LinkedIn",
+    "emailLabel": "מייל",
+    "trainingBadge": "הכשרה",
+    "caseLabels": { "rule": "הכלל העסקי", "found": "מה מצאתי", "did": "מה עשיתי", "outcome": "התוצאה" },
+    "footer": "אביעד לונדון"
+  },
+  "hero": {
+    "name": "אביעד לונדון",
+    "role": "מהנדס QA בכיר – בדיקות ידניות",
+    "intro": "אני בודק תהליכים עסקיים מקצה לקצה במערכות CRM, ERP ו-Ticketing. אני עוקב אחרי טרנזקציה מממשק המשתמש, דרך ה-API ועד מסד הנתונים, וכך יכול להראות איפה התהליך נשבר ומה המשמעות שלו לשחרור הגרסה."
+  },
+  "skills": {
+    "heading": "כישורים",
+    "lede": "שיטות וכלים, מקובצים לפי סוג העבודה שהם משרתים.",
+    "groups": [
+      { "title": "בדיקות ידניות ומוכנות לשחרור", "items": [
+        "בדיקות מקצה לקצה (E2E), בדיקות פונקציונליות ובדיקות אינטגרציה",
+        "בדיקות רגרסיה, Sanity ו-Smoke",
+        "תכנון ועיצוב בדיקות, כולל תיעוד [[STP / STD / STR]]",
+        "מיון ותעדוף באגים, בדיקות חוזרות ודיווח לקראת שחרור"
+      ]},
+      { "title": "אימות API ומסדי נתונים", "items": [
+        "Postman לבקשות REST, תגובות JSON ובדיקת קודי סטטוס HTTP",
+        "[[SQL Server]] ו-MySQL לשאילתות JOIN על כמה טבלאות ולאימות טרנזקציות"
+      ]},
+      { "title": "פלטפורמות ותחומים עסקיים", "items": [
+        "מערכות SaaS ארגוניות, CRM, ERP, Ticketing, POS וניהול מלאי",
+        "Web, דסקטופ, Android ו-iOS",
+        "בדיקות תאימות בין דפדפנים ולוקליזציה לעברית (RTL)"
+      ]},
+      { "title": "כלים ועבודת צוות", "items": [
+        "Jira, [[Azure DevOps / TFS]], Confluence ו-[[Chrome DevTools]]",
+        "כתיבת מדריכי משתמש וקליטה של אנשי QA חדשים",
+        "ניסוח תרחישים ואיתור מקרי קצה בעזרת GenAI"
+      ]},
+      { "title": "הכשרה באוטומציה", "training": true,
+        "note": "לימודים במסגרת קורס, בנפרד מהעבודה המעשית שלי בבדיקות ידניות.",
+        "items": [
+        "אוטומציית בדיקות Full-Stack ב-Java, מכללת ATID",
+        "Selenium, Appium ו-TestNG"
+      ]}
+    ]
+  },
+  "examples": {
+    "heading": "דוגמאות QA",
+    "lede": "שני מקרים קצרים מבדיקות לפני שחרור.",
+    "cases": [
+      {
+        "id": "case-customer-display",
+        "title": "באג בעברית במסך הלקוח",
+        "context": "POS לכרטוס · לוקליזציה · מסך שני",
+        "rule": "הטקסט במסך שפונה ללקוח חייב להיות קריא ללקוח בכל שפה נתמכת.",
+        "found": "בבדיקות לפני שחרור בדקתי את מסך הלקוח בעברית. פריסת ה-RTL הסתירה טקסט שהלקוחות היו צריכים לקרוא.",
+        "did": "סימנתי את התקלה כחוסמת שחרור, כי לקוחות לא יכלו לראות מידע שנועד להם.",
+        "outcome": "הצוות תיקן אותה לפני העלייה לפרודקשן."
+      },
+      {
+        "id": "case-on-hold",
+        "title": "סגירת פריט CRM שנמצא בהמתנה",
+        "context": "CRM · סטטוסים בתהליך עבודה · בדיקת מפרט",
+        "rule": "מפרט תהליך העבודה אִפשר להעביר פריט מהסטטוס {{On Hold}} לסטטוס {{Done}}.",
+        "found": "באפליקציה, המעבר היחיד שהיה זמין מהסטטוס {{On Hold}} היה לסטטוס {{In Progress}}. משתמש לא יכול היה לסגור פריט ישירות כשהוא בסטטוס {{On Hold}}.",
+        "did": "עברתי על הכלל יחד עם המפתח ודיווחתי על המעבר החסר.",
+        "outcome": "הצוות תיקן את זה לפני השחרור."
+      }
+    ]
+  },
+  "experience": {
+    "heading": "ניסיון",
+    "rolesHeading": "תפקידי QA בתוכנה",
+    "roles": [
+      { "years": "2023–2026", "company": "PRES.global", "title": "מהנדס QA בכיר",
+        "summary": "תכננתי והרצתי מחזורי בדיקות למערכת CRM, אימתתי טרנזקציות באמצעות Postman ו-[[SQL Server]], ואיתרתי באג לוקליזציה בעברית לפני השחרור." },
+      { "years": "2021–2023", "company": "STORRSOFT", "title": "מהנדס QA",
+        "summary": "בדקתי מוצרי Web, מובייל ו-SaaS מקצה לקצה וליוויתי באגים דרך רגרסיה ועד לסגירתם." },
+      { "years": "2018–2020", "company": "Pentagon 2000 Software", "title": "מהנדס QA ג׳וניור",
+        "summary": "תכננתי בדיקות על בסיס מפרטי מערכת ואימתתי תהליכי ERP במודולי דסקטופ ו-Web." },
+      { "years": "2011–2014", "company": "By The People", "title": "בודק QA",
+        "summary": "בדקתי אפליקציות Web ומובייל והרצתי בדיקות רגרסיה, התקנה ותחזוקה." }
+    ],
+    "relatedHeading": "ניסיון נוסף",
+    "related": [
+      { "years": "2011–2018", "company": "Intel Corporation", "title": "עוזר מעבדה" }
+    ],
+    "educationHeading": "השכלה",
+    "education": [
+      { "years": "2014–2018", "company": "הטכניון", "title": "הנדסת תוכנה" }
+    ],
+    "credentialsHeading": "הסמכות",
+    "credentials": [ "ISTQB Certified Tester Foundation Level (CTFL)" ]
+  },
+  "contactSection": {
+    "heading": "יצירת קשר",
+    "text": "אני מחפש משרת QA ידני במערכות עסקיות מורכבות. הדרך המהירה ביותר להגיע אליי היא במייל."
+  }
+}

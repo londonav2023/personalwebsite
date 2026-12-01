@@ -1,0 +1,122 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "meta": {
+    "title": "Aviad London | Senior Manual QA Engineer",
+    "description": "Aviad London tests business workflows end to end across CRM, ERP and ticketing systems, from the user interface through the API to the database."
+  },
+  "contact": {
+    "email": "aviad.london@gmail.com",
+    "emailSubject": "QA role",
+    "linkedin": "https://www.linkedin.com/in/aviad-london"
+  },
+  "portrait": {
+    "src": "../assets/portrait.jpg",
+    "position": "50% 30%",
+    "alt": "Head-and-shoulders portrait of Aviad London",
+    "initials": "AL"
+  },
+  "ui": {
+    "skip": "Skip to main content",
+    "navLabel": "Page sections",
+    "nav": { "skills": "Skills", "examples": "QA examples", "experience": "Experience", "contact": "Contact" },
+    "otherLang": { "code": "he", "label": "עברית", "title": "קראו את האתר בעברית" },
+    "themeLabel": "Dark theme",
+    "emailCta": "Email me about a QA role",
+    "examplesCta": "View QA examples",
+    "linkedinCta": "LinkedIn profile",
+    "emailLabel": "Email",
+    "trainingBadge": "Training",
+    "caseLabels": { "rule": "Business rule", "found": "What I found", "did": "What I did", "outcome": "Outcome" },
+    "footer": "Aviad London"
+  },
+  "hero": {
+    "name": "Aviad London",
+    "role": "Senior Manual QA Engineer",
+    "intro": "I test business workflows end to end across CRM, ERP and ticketing systems. I follow a transaction from the user interface through the API to the database, so I can show where the flow breaks and what that means for release."
+  },
+  "skills": {
+    "heading": "Skills",
+    "lede": "Methods and tools, grouped by the work they support.",
+    "groups": [
+      { "title": "Manual QA and release readiness", "items": [
+        "End-to-end, functional and integration testing",
+        "Regression, sanity and smoke testing",
+        "Test planning and design, with STP / STD / STR documentation",
+        "Defect triage, retesting and release reporting"
+      ]},
+      { "title": "API and database validation", "items": [
+        "Postman for REST requests, JSON responses and HTTP status checks",
+        "SQL Server and MySQL for multi-table joins and transaction validation"
+      ]},
+      { "title": "Platforms and business domains", "items": [
+        "Enterprise SaaS, CRM, ERP, ticketing, POS and inventory",
+        "Web, desktop, Android and iOS",
+        "Cross-browser checks and Hebrew RTL localization"
+      ]},
+      { "title": "Tools and collaboration", "items": [
+        "Jira, Azure DevOps / TFS, Confluence and Chrome DevTools",
+        "User guides and QA onboarding",
+        "GenAI-assisted scenario drafting and edge-case discovery"
+      ]},
+      { "title": "Automation training", "training": true,
+        "note": "Coursework, kept separate from my hands-on manual QA work.",
+        "items": [
+        "Full-stack test automation in Java, ATID College",
+        "Selenium, Appium and TestNG"
+      ]}
+    ]
+  },
+  "examples": {
+    "heading": "QA examples",
+    "lede": "Two short cases from pre-release testing.",
+    "cases": [
+      {
+        "id": "case-customer-display",
+        "title": "A Hebrew defect on the customer display",
+        "context": "Ticketing POS · Localization · Second display",
+        "rule": "Text on the customer-facing display must be readable by the customer in every supported language.",
+        "found": "During pre-release testing, I checked the customer-facing display in Hebrew. The RTL layout hid text that customers needed to read.",
+        "did": "I flagged the issue as release-blocking, because customers could not see information meant for them.",
+        "outcome": "The team corrected it before production."
+      },
+      {
+        "id": "case-on-hold",
+        "title": "Closing an on-hold CRM item",
+        "context": "CRM · Workflow states · Specification review",
+        "rule": "The workflow specification allowed an item to move from {{On Hold}} to {{Done}}.",
+        "found": "In the application, the only available transition from {{On Hold}} was {{In Progress}}. A user could not close the item directly from {{On Hold}}.",
+        "did": "I reviewed the rule with the developer and reported the missing transition.",
+        "outcome": "The team fixed it before release."
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Experience",
+    "rolesHeading": "Software QA roles",
+    "roles": [
+      { "years": "2023–2026", "company": "PRES.global", "title": "Senior Quality Assurance Engineer",
+        "summary": "Planned and executed CRM test cycles, verified transactions with Postman and SQL Server, and caught a Hebrew localization defect before release." },
+      { "years": "2021–2023", "company": "STORRSOFT", "title": "Quality Assurance Engineer",
+        "summary": "Tested web, mobile and SaaS products end to end and tracked defects through regression and closure." },
+      { "years": "2018–2020", "company": "Pentagon 2000 Software", "title": "Junior QA Engineer",
+        "summary": "Designed tests from system specifications and verified ERP workflows across desktop and web modules." },
+      { "years": "2011–2014", "company": "By The People", "title": "Quality Assurance Tester",
+        "summary": "Tested web and mobile applications and ran regression, installation and maintenance checks." }
+    ],
+    "relatedHeading": "Related experience",
+    "related": [
+      { "years": "2011–2018", "company": "Intel Corporation", "title": "Laboratory Assistant" }
+    ],
+    "educationHeading": "Education",
+    "education": [
+      { "years": "2014–2018", "company": "Technion", "title": "Software Engineering" }
+    ],
+    "credentialsHeading": "Credentials",
+    "credentials": [ "ISTQB Certified Tester Foundation Level (CTFL)" ]
+  },
+  "contactSection": {
+    "heading": "Contact",
+    "text": "I'm looking for manual QA roles on complex business systems. Email is the quickest way to reach me."
+  }
+}
