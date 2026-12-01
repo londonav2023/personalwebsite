@@ -24,7 +24,7 @@ npm test                # build, then run acceptance checks AC 01–06 (needs Pl
 ```
 
 ## Deploy
-Push to a GitHub repository and turn on **Settings → Pages → Source: GitHub Actions**. The included workflow builds and publishes `dist/`. Netlify or Cloudflare Pages also work: use build command `node build.mjs` and output folder `dist`.
+Work happens on `dev`. The live site publishes when changes are pushed to `prod`: the workflow in `.github/workflows/pages.yml` builds and publishes `dist/`. GitHub **Settings → Pages → Source** must be set to **GitHub Actions**. Netlify or Cloudflare Pages also work: use build command `node build.mjs` and output folder `dist`.
 
 ## URLs
 - `/en/` and `/he/` are the language pages. A direct link always opens the language it names.
